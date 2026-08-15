@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Pith.Console/Pith.Console.csproj" />
+  <Project Path="Pith.Domain/Pith.Domain.csproj" />
+  <Project Path="Pith.Simulation/Pith.Simulation.csproj" />
+  <Project Path="Pith.Tests/Pith.Tests.csproj" />
+</Solution>
