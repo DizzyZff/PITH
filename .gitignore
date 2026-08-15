@@ -1,0 +1,67 @@
+# .NET build output
+**/bin/
+**/obj/
+artifacts/
+
+# Test output
+TestResults/
+coverage/
+coverage.*
+*.coverage
+*.coveragexml
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+appsettings.Development.local.json
+secrets.json
+
+# BenchmarkDotNet
+BenchmarkDotNet.Artifacts/
+
+# Publish output
+publish/
+
+# Generated files
+Generated/
+*.generated.cs
+
+# Operating systems
+.DS_Store
+Thumbs.db
+desktop.ini
